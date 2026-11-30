@@ -5,59 +5,17 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
-# Site Settings
-title                    : "Chao Wang"
-description              : "PhD candidate in Management Science"
-repository               : "chaodwang/chaodwang.github.io"
-google_scholar_stats_use_cdn : true
+# Site settings
+title: "Meiying Wang"
+description: "PhD candidate in Marketing"
+repository: "calfoy/meiyingw.github.io"
 
-# google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
-
-# SEO Related
-google_site_verification :  # bMtFOYF35O-5ubX77in9rC5EHitQ_sXbbZivD4FXd_o
-bing_site_verification   :  # 61bfe3d63b4c8e353384f8db25637f1d
-baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
-
-# Site Author
 author:
-  name             : "Chao Wang"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "ESADE Business School"
-  location         : "Barcelona, Spain"
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=BjYWVj0AAAAJ"
-  email            : "chao.wang@esade.edu"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
-
+  name: "Meiying Wang"
+  avatar: "/images/meiying-monogram.png"
+  bio: "London Business School"
+  location: "London, United Kingdom"
+  email: "mwang@london.edu"
 
 # Reading Files
 include:
@@ -136,7 +94,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/London
 
 
 # Plugins

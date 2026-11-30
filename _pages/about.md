@@ -1,84 +1,84 @@
 ---
 permalink: /
-title: ""
-excerpt: ""
+title: "Meiying Wang"
+description: "Meiying Wang is a PhD candidate in Marketing at London Business School studying counterfactual thinking, framing, and consumer decision making."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+# About me {#about-me}
 
+I’m a PhD candidate in Marketing at London Business School. I study how the way people frame a choice, the reference points they use, and the alternatives they imagine shape their judgments and decisions. My current research looks at how missed opportunities affect later purchases and how people respond to rules with tolerance zones.
 
-<span class='anchor' id='about-me'></span>
-# About me
+I earned a Bachelor of Social Sciences in Psychology with First Class Honours from the University of Hong Kong, spent a semester as a visiting student at the University of St Andrews, and worked as a full-time research assistant at ShanghaiTech University before joining London Business School.
 
+You can reach me at [mwang@london.edu](mailto:mwang@london.edu).
 
-I’m a researcher interested in behavioral and psychological studies. Currently, I am a 4th year PhD candidate in Marketing at London Business School. My research investigates how **reference points and counterfactual thinking** shape individual decisions and actions, particularly in consumer behaviors.
-Before joining LBS, I obtained my Bachelor’s degree in Social Sciences (psychology) from University of Hong Kong and worked as a research assistant at ShanghaiTech University. I am very curious about the psychological precedents behind people’s behaviors, choices and judgments, and I hope to conduct some interesting research that might be informative or change-provoking!
+## Curriculum vitae {#cv}
 
-<br>
+[Download my CV (PDF)]({{ '_pages/CV_MEIYING_WANG_CURRENT.pdf' | relative_url }})
 
-Drop me a note via this [link](mailto:mwang@london.edu) if you'd like to connect!
+## Publications {#publications}
 
-<span class='anchor' id='cv'></span>
-# Curriculum Vitae
+- Zhou, H., **Wang, M.**, Yang, Y., & Majka, E. A. (2024). [Face masks facilitate discrimination of genuine and fake smiles–But people believe the opposite](https://doi.org/10.1016/j.jesp.2024.104658). *Journal of Experimental Social Psychology, 115*, 104658. Featured in the SPSP *Character & Context* blog (February 2025).
+- Jacobs, T. P., **Wang, M.**, Leach, S., Siu, H. L., Khanna, M., Chan, K. W., Chau, H. T., Tam, K. Y. Y., & Feldman, G. (2024). [Revisiting the Motivated Denial of Mind to Animals Used for Food: Replication Registered Report of Bastian et al. (2012)](https://doi.org/10.5334/irsp.932). *International Review of Social Psychology, 37*(1), Article 6.
+- Brick, C., Fillon, A., Yeung, S. K., **Wang, M.**, Lyu, H., Ho, J. Y. J., … & Feldman, G. (2021). [Self-interest is overestimated: Two successful pre-registered replications and extensions of Miller and Ratner (1998)](https://doi.org/10.1525/collabra.23443). *Collabra: Psychology, 7*(1), 23443.
 
-Click to view my <a href="https://chaodwang.github.io/_pages/CV_MEIYING_Wang_CURRENT.pdf" class="image fit" target="_blank">CV</a>
+## Work in progress {#work-in-progress}
 
+- **The divergent impact of missed opportunities**, with Jonathan Z. Berman and David Faro. Manuscript in preparation.
+- **Perception and preferences for policies with tolerance zones**, with Özlem Tetik, Amanda Geiser, and Jonathan Z. Berman. Manuscript in preparation.
+- **Beyond Morality: Re-explaining the Tainted Altruism Effect**, with Stephanie Chen. Data collection in progress.
+- **Alternative consideration in consumption decisions**, with Lisha Yuan. Conceptualization and data collection.
+- **Moral attribution revisited: Replication and extensions of Woolfolk et al. (2006)**, with R. Szekely-Copîndean, S. M. Ho, Y. T. Law, C. F. Leung, N. D. Ho, K. H. Chow, and G. Feldman. Data collection in progress.
 
-<span class='anchor' id='publications'></span>
-# Publications
-- Zhou, H., **Wang, M.**, Yang, Y., & Majka, E. A. (2024). Face masks facilitate discrimination of genuine and fake smiles–But people believe the opposite. *Journal of Experimental Social Psychology, 115*, 104658. [https://doi.org/10.1016/j.jesp.2024.104658]
+## Conference presentations {#presentations}
 
-- Jacobs, T. P., **Wang, M.**, Leach, S., Siu, H. L., Khanna, M., Chan, K. W., Chau, H. T., Tam, K. Y. Y., & Feldman, G. (2024). Revisiting the Motivated Denial of Mind to Animals Used for Food: Replication Registered Report of Bastian et al. (2012). *International Review of Social Psychology, 37*(1): 6, 1–15. [https://doi.org/10.5334/irsp.932]
+### The divergent impact of missed opportunities: How missing out can either motivate or demotivate consumers to purchase
 
-- *Brick, C., *Fillon, A., *Yeung, S. K., ***Wang‎, M.**, *Lyu‎, H., *Ho‎, J. Y. J., ... & Feldman, G. (2021). Self-interest is overestimated: Two successful pre-registered replications and extensions of Miller and Ratner (1998). *Collabra: Psychology, 7*(1), 23443. [https://doi.org/10.1525/collabra.23443]
+- Society of Consumer Psychology (SCP), Cancún, March 2027 (scheduled)
+- European Marketing Academy (EMAC), Bath, June 2026
+- EMAC Doctoral Colloquium, Madrid, May 2025
+- Association for Consumer Research (ACR), Paris, September 2024
+- Society for Judgment and Decision Making (SJDM), San Francisco, November 2023 (poster)
+- SJDM Doctoral Symposium, online, June 2023
 
+### Preferences and Perceptions of Tolerance Zones in Policy
 
-<span class='anchor' id='work-in-progress'></span>
-# Work in progress
+- Association for Consumer Research (ACR), Chicago, September 2026
+- Society for Judgment and Decision Making (SJDM), Denver, November 2025
+- Subjective Probability, Utility, and Decision Making (SPUDM), Lucca, September 2025
+- London Marketing PhD Research Day, London, February 2025
 
-- The divergent impact of missed opportunities, with Berman, J., and Faro, D. *Manuscript in preparation*.
+## Teaching {#teaching}
 
-- Perception and Preferences for Policies with Tolerance Zones, with Özlem Tetik, Amanda Geiser, and Jonathan Beran. *Data collection in progress*.  
+**London Business School**
 
+- Tutor, Statistical Research Methods II (2024–2027)
+- Teaching assistant, Marketing Core (2024–2026), Creativity in Business (2025–2026), and Customer and Market Insights (2026)
 
-<span class='anchor' id='presentations'></span>
-# Conference presentations
+**China Europe International Business School**
 
-“The divergent impact of missed opportunities: How missing out can either motivate or demotivate consumers to purchase”
-- EMAC Doctoral Colloquium, May 2025
-- ACR presentation, Paris, Sep 2024
-- SJDM poster presentation, San Francisco, Nov 2023
-- SJDM doctoral symposium, Virtual, Jun 2023
+- Teaching assistant, Consumer Psychology (2021)
 
-“Preferences and Perceptions of Tolerance Zones in Policy”
-- London Marketing PhD Research Day, London, Feb 2025
+**ShanghaiTech University**
 
+- Teaching assistant, Design Thinking (2021), Rationality Unraveled (2021), and Negotiation (2020)
 
+## Honors and awards {#awards}
 
-<br>
-<br>
-<br>
+- Noorjehan Pirani PhD Fellowship Award, London Business School (2026)
+- Santander Career Grant Award, Santander (2026)
+- Jane Beattie Memorial Scholarship, SJDM (2025)
+- J. Frank Yates Memorial Scholarship, SJDM (2023)
+- Snickers Campus Innovation Campaign Top 15 Team, Mars, Incorporated (2020)
+- Lee Shau Kee Scholarships for Student Enrichment, University of Hong Kong (2018–2019)
+- Serena Yang Award, University of Hong Kong (2017–2018)
+- Dean’s Honors List, University of Hong Kong (2016, 2017)
 
+## Academic service {#service}
 
-
-<p align="center">
-Site by <a href="https://chaodwang.github.io/" target="_blank">Meiying Wang</a> Theme by <a href="https://rayeren.github.io/" target="_blank">RayeRen</a>
-</p>
-
-
-
-
-
-
-
-
-
+- Co-organizer, Transatlantic Doctoral Conference, London Business School (2025)
+- Organizer, LBS Marketing PhD Workshop (2024–2026)
